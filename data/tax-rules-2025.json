@@ -1,0 +1,17 @@
+{
+  "year": 2025,
+  "description": "Personal Income Tax Act (PITA) 2011 (Amended)",
+  "has_cra": true,
+  "cra_fixed": 200000,
+  "cra_percentage": 0.01,
+  "cra_gross_percentage": 0.20,
+  "has_rent_relief": false,
+  "bands": [
+    { "limit": 300000, "rate": 0.07 },
+    { "limit": 300000, "rate": 0.11 },
+    { "limit": 500000, "rate": 0.15 },
+    { "limit": 500000, "rate": 0.19 },
+    { "limit": 1600000, "rate": 0.21 },
+    { "limit": 999999999999, "rate": 0.24 }
+  ]
+}

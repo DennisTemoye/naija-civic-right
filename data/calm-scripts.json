@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Initial Greeting",
+    "script": "Good afternoon, officer. Well done, sir/ma.",
+    "context": "Always start with a greeting. It lowers tension immediately."
+  },
+  {
+    "title": "Request for Documents",
+    "script": "Yes officer, here are my papers. They are all complete.",
+    "context": "Hand them over calmly. Do not throw them."
+  },
+  {
+    "title": "Request to Search Car",
+    "script": "No problem, officer. Please go ahead.",
+    "context": "You have the right to watch them search. Step out and observe politely."
+  },
+  {
+    "title": "Request for Phone",
+    "script": "Officer, with respect, my phone is private property. Unless there is a warrant, I cannot unlock it.",
+    "context": "This is risky. If they insist aggressively, prioritize safety over rights."
+  },
+  {
+    "title": "Asking for 'Something for the weekend'",
+    "script": "Officer, things are tight right now. I don't have anything to give today. Thank you for your work.",
+    "context": "Smile. Don't be angry. Firm but polite refusal."
+  }
+]

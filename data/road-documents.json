@@ -1,0 +1,58 @@
+[
+  {
+    "agency": "FRSC",
+    "vehicle_type": "Private",
+    "allowed": [
+      "Driver's License (Original)",
+      "Vehicle License (AutoReg)",
+      "Certificate of Insurance",
+      "Road Worthiness Certificate"
+    ],
+    "not_allowed": [
+      "Customs Papers (unless vehicle is new/unregistered)",
+      "Proof of Ownership (on the road)",
+      "Allocation of Engine Number"
+    ]
+  },
+  {
+    "agency": "FRSC",
+    "vehicle_type": "Commercial",
+    "allowed": [
+      "Driver's License (Class E)",
+      "Vehicle License",
+      "Certificate of Insurance",
+      "Road Worthiness",
+      "Hackney Permit"
+    ],
+    "not_allowed": [
+      "Proof of Ownership"
+    ]
+  },
+  {
+    "agency": "Police",
+    "vehicle_type": "Private",
+    "allowed": [
+      "Driver's License",
+      "Vehicle Particulars",
+      "Tint Permit (if tinted)",
+      "Police CMR (Central Motor Registry)"
+    ],
+    "not_allowed": [
+      "Customs Papers (for registered cars)",
+      "Checking your phone content"
+    ]
+  },
+  {
+    "agency": "VIO",
+    "vehicle_type": "Private",
+    "allowed": [
+      "Driver's License",
+      "Vehicle License",
+      "Road Worthiness",
+      "MOT Certificate"
+    ],
+    "not_allowed": [
+      "Customs Papers"
+    ]
+  }
+]

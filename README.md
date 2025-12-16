@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🇳🇬 NaijaCivic Rights Platform
 
-## Getting Started
+A modern, mobile-first civic-tech platform designed to help Nigerians know their rights, handle road stops calmly, and calculate their taxes accurately.
 
-First, run the development server:
+## 🔥 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+*   **Road Rights Checker**: Instantly verify what documents Police, FRSC, or VIO can legally request.
+*   **"I've Been Stopped" Mode**: Calm scripts and safety tips for de-escalating road encounters.
+*   **Tax Calculator (2025/2026)**: Accurate PAYE calculator with versioned tax rules.
+*   **Tax Eligibility Checker**: Simple flow to check if you are taxable.
+*   **Offline Ready**: Built as a PWA to work in low-network conditions.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+*   **Framework**: Next.js 15 (App Router)
+*   **Styling**: Tailwind CSS v4
+*   **Language**: TypeScript
+*   **Data**: Static JSON (Versioned)
+*   **State**: React Hooks (No external state libraries)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+1.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
 
-To learn more about Next.js, take a look at the following resources:
+2.  **Run Development Server**:
+    ```bash
+    npm run dev
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3.  **Build for Production**:
+    ```bash
+    npm run build
+    npm start
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Project Structure
 
-## Deploy on Vercel
+*   `app/`: Next.js App Router pages and layouts.
+*   `components/`: Reusable UI components (`RoadChecker`, `TaxCalculator`, etc.).
+*   `data/`: Static JSON files for logic and content.
+*   `public/`: Static assets.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎨 Design Philosophy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*   **Calm & Respectful**: The UI and copy are designed to de-escalate tension.
+*   **Mobile-First**: Optimized for thumb interaction on mobile devices.
+*   **Nigerian Context**: Uses simple Nigerian English and relevant color palettes.
+
+---
+Built with ❤️ for Nigeria.

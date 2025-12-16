@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@variant dark (&:where(.dark, .dark *));
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+@theme {
+  --color-civic-green: #006b3f;
+  --color-civic-green-light: #e6f4ea;
+  --color-civic-accent: #facc15; /* Yellow for highlights */
+  --color-civic-dark: #064e3b;
+  
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #F9FAFB;
+  --foreground: #1F2937;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for "Modern African Civic Design" */
+.civic-card {
+  @apply bg-white dark:bg-neutral-900 rounded-2xl shadow-sm border border-gray-100 dark:border-neutral-800 p-6;
+}
+
+.civic-button {
+  @apply bg-civic-green text-white font-medium py-3 px-6 rounded-xl active:scale-95 transition-transform duration-200 flex items-center justify-center gap-2 shadow-md hover:bg-civic-dark;
+}
+
+.civic-button-outline {
+  @apply border-2 border-civic-green text-civic-green font-medium py-3 px-6 rounded-xl active:scale-95 transition-transform duration-200 flex items-center justify-center gap-2 hover:bg-civic-green-light dark:hover:bg-neutral-800;
+}
+
+.civic-input {
+  @apply w-full p-4 rounded-xl border border-gray-200 dark:border-neutral-700 bg-gray-50 dark:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-civic-green/50 transition-all;
+}
+
+.civic-label {
+  @apply block text-sm font-medium text-gray-600 dark:text-gray-400 mb-2;
 }
