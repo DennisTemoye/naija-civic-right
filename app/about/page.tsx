@@ -1,8 +1,19 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | NaijaCivic",
-  description: "About NaijaCivic Rights platform.",
+  title: "About Us",
+  description: "Learn about NaijaCivic, a civic-tech initiative empowering everyday Nigerians with knowledge to navigate daily interactions with the state. Our mission is to reduce friction between citizens and authorities through education and transparency.",
+  openGraph: {
+    title: "About NaijaCivic",
+    description: "A civic-tech initiative empowering everyday Nigerians with knowledge to navigate daily interactions with the state.",
+    url: "https://naijacivic.ng/about",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About NaijaCivic",
+    description: "A civic-tech initiative empowering everyday Nigerians with knowledge to navigate daily interactions with the state.",
+  },
 };
 
 export default function AboutPage() {

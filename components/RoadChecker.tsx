@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react";
 import roadData from "@/data/road-documents.json";
 
-type Agency = "FRSC" | "Police" | "VIO";
+type Agency = "FRSC" | "Police" | "VIO" | "Customs";
 type VehicleType = "Private" | "Commercial";
 
 export default function RoadChecker() {
@@ -24,8 +24,8 @@ export default function RoadChecker() {
         </h2>
         
         {/* Agency Selection */}
-        <div className="grid grid-cols-3 gap-3 mb-6">
-          {(["FRSC", "Police", "VIO"] as Agency[]).map((a) => (
+        <div className="grid grid-cols-4 gap-3 mb-6">
+          {(["FRSC", "Police", "VIO", "Customs"] as Agency[]).map((a) => (
             <button
               key={a}
               onClick={() => setAgency(a)}
@@ -48,8 +48,8 @@ export default function RoadChecker() {
               onClick={() => setVehicleType(v)}
               className={`py-2 px-6 rounded-full text-sm font-medium transition-all ${
                 vehicleType === v
-                  ? "bg-civic-dark text-white ring-2 ring-civic-green-light"
-                  : "bg-transparent border border-gray-300 text-gray-500"
+                  ? "bg-civic-green dark:bg-civic-dark text-white ring-2 ring-civic-green-light"
+                  : "bg-transparent border border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400"
               }`}
             >
               {v} Vehicle

@@ -1,8 +1,18 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Disclaimer | NaijaCivic",
-  description: "Legal disclaimer for NaijaCivic Rights platform.",
+  title: "Legal Disclaimer",
+  description: "Legal disclaimer for NaijaCivic. The information provided does not constitute legal advice and is for general informational purposes only. Read our full disclaimer.",
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Legal Disclaimer | NaijaCivic",
+    description: "Legal disclaimer for NaijaCivic Rights platform.",
+    url: "https://naijacivic.ng/disclaimer",
+    type: "website",
+  },
 };
 
 export default function DisclaimerPage() {

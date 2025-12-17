@@ -2,8 +2,29 @@ import TaxCalculator from "@/components/TaxCalculator";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "PAYE Tax Calculator | NaijaCivic",
-  description: "Calculate your Personal Income Tax (PAYE) in Nigeria with 2025 and 2026 rules.",
+  title: "PAYE Tax Calculator",
+  description: "Calculate your Personal Income Tax (PAYE) in Nigeria with 2025 and 2026 tax rules. Accurate tax calculation with rent relief, capital gains, and take-home pay estimates.",
+  keywords: [
+    "PAYE tax calculator Nigeria",
+    "Nigerian tax calculator 2025",
+    "Nigerian tax calculator 2026",
+    "Personal income tax Nigeria",
+    "Tax calculator with rent relief",
+    "Nigeria tax act 2025",
+    "Calculate take-home pay Nigeria",
+    "PAYE calculation Nigeria",
+  ],
+  openGraph: {
+    title: "PAYE Tax Calculator | NaijaCivic",
+    description: "Calculate your Personal Income Tax (PAYE) in Nigeria with 2025 and 2026 tax rules.",
+    url: "https://naijacivic.ng/tax-calculator",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PAYE Tax Calculator | NaijaCivic",
+    description: "Calculate your Personal Income Tax (PAYE) in Nigeria with 2025 and 2026 tax rules.",
+  },
 };
 
 export default function TaxCalculatorPage() {

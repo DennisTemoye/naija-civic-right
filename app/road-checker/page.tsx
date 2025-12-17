@@ -2,8 +2,28 @@ import RoadChecker from "@/components/RoadChecker";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Road Document Checker | NaijaCivic",
-  description: "Check what documents Police, FRSC, and VIO are legally allowed to request in Nigeria.",
+  title: "Road Document Checker",
+  description: "Instantly check what documents Police, FRSC, and VIO are legally allowed to request in Nigeria. Know your rights during road stops and avoid illegal harassment.",
+  keywords: [
+    "FRSC documents required",
+    "VIO documents Nigeria",
+    "Police road stop documents",
+    "Nigerian road documents",
+    "What documents do I need for FRSC",
+    "Road safety documents Nigeria",
+    "Vehicle inspection documents",
+  ],
+  openGraph: {
+    title: "Road Document Checker | NaijaCivic",
+    description: "Instantly check what documents Police, FRSC, and VIO are legally allowed to request in Nigeria.",
+    url: "https://naijacivic.ng/road-checker",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Road Document Checker | NaijaCivic",
+    description: "Instantly check what documents Police, FRSC, and VIO are legally allowed to request in Nigeria.",
+  },
 };
 
 export default function RoadCheckerPage() {

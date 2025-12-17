@@ -54,5 +54,35 @@
     "not_allowed": [
       "Customs Papers"
     ]
+  },
+  {
+    "agency": "Customs",
+    "vehicle_type": "Private",
+    "allowed": [
+      "Customs Duty Payment Receipt",
+      "Import Duty Documents",
+      "Bill of Lading (for imported vehicles)",
+      "Vehicle Identification Number (VIN) Valuation",
+      "Customs Release Order"
+    ],
+    "not_allowed": [
+      "Driver's License alone (not their jurisdiction)",
+      "Vehicle License (not their primary concern)"
+    ]
+  },
+  {
+    "agency": "Customs",
+    "vehicle_type": "Commercial",
+    "allowed": [
+      "Customs Duty Payment Receipt",
+      "Import Duty Documents",
+      "Bill of Lading",
+      "Commercial Invoice",
+      "Customs Release Order",
+      "PAAR (Pre-Arrival Assessment Report)"
+    ],
+    "not_allowed": [
+      "Road Worthiness (not their jurisdiction)"
+    ]
   }
 ]

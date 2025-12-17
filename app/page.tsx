@@ -1,4 +1,30 @@
 import Link from "next/link";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Home",
+  description: "NaijaCivic helps you navigate road stops calmly, verify required documents, and calculate your taxes accurately. Know your rights and responsibilities as a Nigerian citizen.",
+  openGraph: {
+    title: "NaijaCivic - Know Your Rights, Stay Stress-Free on Nigerian Roads",
+    description: "The all-in-one civic tool to help you handle road stops calmly, verify documents, and calculate your taxes accurately. Built for Nigerians.",
+    url: "https://naijacivic.ng",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "NaijaCivic - Know Your Rights",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "NaijaCivic - Know Your Rights, Stay Stress-Free on Nigerian Roads",
+    description: "The all-in-one civic tool to help you handle road stops calmly, verify documents, and calculate your taxes accurately.",
+    images: ["/og-image.png"],
+  },
+};
 
 export default function Home() {
   return (

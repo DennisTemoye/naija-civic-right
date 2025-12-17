@@ -80,7 +80,7 @@ export default function TaxCalculator() {
       rentRelief = Math.min(rules.rent_relief_limit, rent * rules.rent_relief_rate);
     }
 
-    const pension = annualGross * (parseFloat(pensionRate) / 100);
+    const pension = annualGross * ((parseFloat(pensionRate) || 0) / 100);
     const nhfAmount = nhf ? annualGross * 0.025 : 0;
     const nhisAmount = parseFloat(nhis.replace(/,/g, "")) || 0;
     const lifeAssuranceAmount = parseFloat(lifeAssurance.replace(/,/g, "")) || 0;
@@ -248,75 +248,75 @@ export default function TaxCalculator() {
       </div>
 
       {result && (
-        <div className="civic-card bg-civic-dark text-white border-none animate-in zoom-in-95 duration-300">
+        <div className="civic-card bg-civic-green dark:bg-civic-dark border-civic-green dark:border-none animate-in zoom-in-95 duration-300">
           <div className="text-center mb-6">
-            <p className="text-civic-green-light text-sm font-medium uppercase tracking-wider mb-1">Estimated Monthly Tax</p>
-            <h3 className="text-4xl font-bold text-white">{formatCurrency(result.monthlyTax)}</h3>
+            <p className="text-black dark:text-civic-green-light text-sm font-medium uppercase tracking-wider mb-1">Estimated Monthly Tax</p>
+            <h3 className="text-4xl font-bold text-black dark:text-white">{formatCurrency(result.monthlyTax)}</h3>
           </div>
 
-          <div className="grid grid-cols-2 gap-4 border-t border-white/10 pt-6">
+          <div className="grid grid-cols-2 gap-4 border-t border-white/20 dark:border-white/10 pt-6">
             <div>
-              <p className="text-xs text-gray-300 mb-1">Net Take Home (Monthly)</p>
-              <p className="text-xl font-bold text-white">{formatCurrency(result.takeHome)}</p>
+              <p className="text-xs text-black/90 dark:text-gray-300 mb-1">Net Take Home (Monthly)</p>
+              <p className="text-xl font-bold text-black dark:text-white">{formatCurrency(result.takeHome)}</p>
             </div>
             <div className="text-right">
-              <p className="text-xs text-gray-300 mb-1">Effective Tax Rate</p>
-              <p className="text-xl font-bold text-white">
+              <p className="text-xs text-black/90 dark:text-gray-300 mb-1">Effective Tax Rate</p>
+              <p className="text-xl font-bold text-black dark:text-white">
                 {result.totalIncome > 0 ? ((result.annualTax / result.totalIncome) * 100).toFixed(1) : 0}%
               </p>
             </div>
           </div>
 
-          <div className="mt-6 pt-4 border-t border-white/10">
+          <div className="mt-6 pt-4 border-t border-white/20 dark:border-white/10">
             <details className="group">
-              <summary className="flex justify-between items-center cursor-pointer list-none text-sm text-civic-green-light hover:text-white transition-colors">
+              <summary className="flex justify-between items-center cursor-pointer list-none text-sm text-black dark:text-civic-green-light hover:text-white/80 dark:hover:text-white transition-colors">
                 <span>See Breakdown (Annual)</span>
                 <span className="group-open:rotate-180 transition-transform">▼</span>
               </summary>
-              <div className="mt-4 space-y-2 text-sm text-gray-300">
+              <div className="mt-4 space-y-2 text-sm text-black/90 dark:text-gray-300">
                 <div className="flex justify-between">
                   <span>Total Income</span>
                   <span>{formatCurrency(result.totalIncome)}</span>
                 </div>
                 
                 {result.reliefs.cra > 0 && (
-                  <div className="flex justify-between text-green-400">
+                  <div className="flex justify-between text-green-600 dark:text-green-400">
                     <span>Consolidated Relief (CRA)</span>
                     <span>-{formatCurrency(result.reliefs.cra)}</span>
                   </div>
                 )}
                 
                 {result.reliefs.rent > 0 && (
-                  <div className="flex justify-between text-green-400">
+                  <div className="flex justify-between text-green-600 dark:text-green-400">
                     <span>Rent Relief</span>
                     <span>-{formatCurrency(result.reliefs.rent)}</span>
                   </div>
                 )}
 
-                <div className="flex justify-between text-green-400">
+                <div className="flex justify-between text-green-600 dark:text-green-400">
                   <span>Pension & NHF</span>
                   <span>-{formatCurrency(result.reliefs.pension + result.reliefs.nhf)}</span>
                 </div>
 
                 {(result.reliefs.nhis > 0 || result.reliefs.lifeAssurance > 0) && (
-                  <div className="flex justify-between text-green-400">
+                  <div className="flex justify-between text-green-600 dark:text-green-400">
                     <span>Other Deductions</span>
                     <span>-{formatCurrency(result.reliefs.nhis + result.reliefs.lifeAssurance)}</span>
                   </div>
                 )}
 
-                <div className="flex justify-between border-t border-white/10 pt-1 mt-1">
+                <div className="flex justify-between border-t border-black/20 dark:border-white/10 pt-1 mt-1">
                   <span>Taxable Income</span>
                   <span>{formatCurrency(result.taxableIncome)}</span>
                 </div>
                 
                 {year === 2026 && result.taxableIncome > 0 && result.taxableIncome <= 800000 && (
-                   <div className="text-xs text-civic-green-light italic text-right">
+                   <div className="text-xs text-black dark:text-civic-green-light italic text-right">
                      * Covered by 0% Tax Band
                    </div>
                 )}
 
-                <div className="flex justify-between font-bold text-white pt-2 border-t border-white/10">
+                <div className="flex justify-between font-bold text-black dark:text-white pt-2 border-t border-black/20 dark:border-white/10">
                   <span>Annual Tax</span>
                   <span>{formatCurrency(result.annualTax)}</span>
                 </div>
@@ -326,7 +326,7 @@ export default function TaxCalculator() {
         </div>
       )}
       
-      <p className="text-center text-xs text-gray-500 mt-4">
+      <p className="text-center text-xs text-black/90 dark:text-gray-500 mt-4">
         * Estimates only. {year === 2026 ? "Based on Nigeria Tax Act 2025." : "Based on PITA 2011."}
       </p>
     </div>
